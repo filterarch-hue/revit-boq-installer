@@ -1,4 +1,4 @@
-﻿# Revit BOQ RMUTI - Public OTA Bootstrapper (clones Private repository via Git)
+# Revit BOQ RMUTI - Public OTA Bootstrapper (clones Private repository via Git)
 # Usage:
 #   irm https://raw.githubusercontent.com/filterarch-hue/revit-boq-installer/main/install_ota.ps1 | iex
 
